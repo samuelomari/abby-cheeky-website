@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d24">
+<title>A Little Something for Abby ✦</title>
+<style>
+:root{--bg:#160d24;--pink:#ff8fbd;--rose:#ffbfd6;--cream:#fff4f8;--muted:#cbb8d4;--glass:rgba(255,255,255,.075)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 15% 15%,#51264f 0,transparent 35%),radial-gradient(circle at 90% 70%,#3a245b 0,transparent 32%),linear-gradient(145deg,#160d24,#21102e 60%,#120b1d);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:38px 38px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.08}to{opacity:.24}}
+header{min-height:100vh;display:grid;place-items:center;text-align:center;padding:32px 20px;position:relative}
+.hero{max-width:760px;animation:rise 1.2s ease both}
+.eyebrow{font:600 11px/1.4 Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--rose)}
+h1{font-size:clamp(3rem,10vw,6.7rem);line-height:.94;margin:22px 0 20px;font-weight:400;letter-spacing:-.055em}
+h1 span{color:var(--pink);font-style:italic}
+.subtitle{font-size:clamp(1.05rem,2.5vw,1.35rem);color:var(--muted);line-height:1.7;max-width:570px;margin:0 auto}
+.scroll{margin-top:52px;color:var(--rose);font:11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;animation:bob 2s infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+main{width:min(900px,92%);margin:0 auto 100px}
+.panel{background:var(--glass);border:1px solid rgba(255,191,214,.19);border-radius:28px;padding:clamp(24px,5vw,48px);margin:28px 0;backdrop-filter:blur(12px);box-shadow:0 22px 70px #09051055;opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}
+.panel.visible{opacity:1;transform:translateY(0)}
+.kicker{font:11px Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--pink)}
+h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:400;margin:12px 0 18px}
+.copy{font-size:1.14rem;line-height:1.9;color:#f5e8f1}
+.heartline{color:var(--pink);letter-spacing:.5em;font-size:1.2rem;margin:20px 0}
+.track{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:#120b1dcc;border:1px solid #ffbfd633;border-radius:20px;padding:20px;margin-top:22px}
+.cover{width:76px;height:76px;border-radius:16px;display:grid;place-items:center;font-size:2rem;background:linear-gradient(135deg,#ff9fc5,#67417b);box-shadow:0 8px 25px #0005}
+.track-info{flex:1;min-width:150px}
+.track-info strong{display:block;font-size:1.2rem;font-weight:400}
+.track-info small{display:block;color:var(--muted);font:12px Arial,sans-serif;margin-top:7px}
+.video-wrap{position:relative;width:100%;aspect-ratio:16/9;margin-top:18px;border-radius:18px;overflow:hidden;background:#090610;box-shadow:0 15px 40px #0006}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+button,.file-label{border:0;border-radius:999px;padding:13px 20px;background:var(--pink);color:#281326;font:700 12px Arial,sans-serif;letter-spacing:.08em;cursor:pointer;transition:transform .25s,box-shadow .25s}
+button:hover,.file-label:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 10px 28px #ff8fbd44}
+input[type=file]{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+audio{width:100%;margin-top:16px;display:none}
+.note{font:12px/1.7 Arial,sans-serif;color:var(--muted);margin-top:14px}
+.quote{font-size:clamp(1.5rem,4vw,2.3rem);line-height:1.45;font-style:italic;color:#ffe0ec}
+.reveal{display:none;margin-top:22px;padding:20px;border-left:2px solid var(--pink);background:#ffffff09;border-radius:0 16px 16px 0;line-height:1.8;color:#f8eaf2}
+.reveal.show{display:block;animation:rise .6s ease both}
+footer{text-align:center;color:#bba8c7;font:11px Arial,sans-serif;letter-spacing:.12em;padding:25px 15px 50px}
+.floating{position:fixed;z-index:-1;font-size:20px;color:#ffb7d2;opacity:.35;animation:float 12s linear infinite}
+@keyframes float{from{transform:translateY(110vh) rotate(0)}to{transform:translateY(-15vh) rotate(240deg)}}
+@media(max-width:560px){.track{align-items:flex-start}.track button{width:100%}}
+</style>
+</head>
+<body>
+<div class="floating" style="left:8%;animation-delay:-2s">♡</div><div class="floating" style="left:78%;animation-delay:-7s">✦</div><div class="floating" style="left:48%;animation-delay:-10s">♡</div>
+<header>
+ <div class="hero">
+  <div class="eyebrow">A tiny corner of the internet · made for Abby</div>
+  <h1>Hey, <span>pretty girl.</span></h1>
+  <p class="subtitle">I made you a little something. Nothing complicated — just a soft reminder that somebody thinks you're wonderfully special.</p>
+  <div class="scroll">Take your time ↓</div>
+ </div>
+</header>
+<main>
+ <section class="panel">
+  <div class="kicker">A little confession</div>
+  <h2>Here's the thing about you…</h2>
+  <p class="copy">You have this way of making ordinary moments feel like the best part of the day. The laughs, the random conversations, the little things you probably don't even notice — I appreciate all of them. And yes, you are allowed to act surprised. I know you're used to being adorable. 🤭</p>
+  <div class="heartline">♡ &nbsp; ♡ &nbsp; ♡</div>
+  <p class="copy">So consider this your official reminder: you're appreciated, you're thought of, and you deserve a day that is as lovely as the energy you bring into mine.</p>
+ </section>
+ <section class="panel">
+  <div class="kicker">Press play, if you like</div>
+  <h2>One of your favourites. 🎧</h2>
+  <p class="copy">I know <em>“For Certain”</em> by PARTYNEXTDOOR is one of your songs, so it had to have its own little moment here.</p>
+  <div class="track">
+   <div class="cover">♫</div>
+   <div class="track-info"><strong>For Certain</strong><small>PARTYNEXTDOOR · official music video</small></div>
+  </div>
+  <div class="video-wrap">
+   <iframe src="https://www.youtube-nocookie.com/embed/4oAUuzX_owA?rel=0" title="PARTYNEXTDOOR - FOR CERTAIN (Official Music Video)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+  <p class="note">Press play above to listen. The music streams from PARTYNEXTDOOR's official YouTube artist channel, so an internet connection is needed.</p>
+ </section>
+ <section class="panel">
+  <div class="kicker">A little note, just for you</div>
+  <h2>And before you go…</h2>
+  <p class="quote">“If I could bottle up the best parts of my day, I suspect quite a few of them would have your name on them.”</p>
+  <button id="surpriseBtn" type="button">A cheeky little surprise ✨</button>
+  <div class="reveal" id="surprise">Breaking news: Abby has once again been caught being effortlessly cute. The investigation is ongoing, but the evidence is overwhelming. Suspect is advised to keep smiling. 😌💕<br><br>And no, you cannot appeal this verdict. x</div>
+ </section>
+</main>
+<footer>MADE WITH A LITTLE EXTRA THOUGHT · JUST FOR YOU, ABBY ♡</footer>
+<script>
+const panels=document.querySelectorAll('.panel');
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+panels.forEach(p=>observer.observe(p));
+document.getElementById('surpriseBtn').addEventListener('click',()=>{
+ const reveal=document.getElementById('surprise');reveal.classList.toggle('show');
+ document.getElementById('surpriseBtn').textContent=reveal.classList.contains('show')?'One more time? 🤭':'A cheeky little surprise ✨';
+});
+</script>
+</body>
+</html>
